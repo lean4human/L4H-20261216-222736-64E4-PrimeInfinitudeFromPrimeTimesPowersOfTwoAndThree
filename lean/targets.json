@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-222736-64E4-PrimeInfinitudeFromPrimeTimesPowersOfTwoAndThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5fb0644a9a8f4af9ed595347cf78f7ee7ab6db300580c375d39b7043739db13c",
+      "source": {
+        "revision": "430fdfb13e9908a8b6ad396e5caa6f3c87359859",
+        "path": "README.md",
+        "sha256": "d5148ef21c1ebff685b6cfe2d4ec1b824bcabc7abcd56cfdcb6ddc54a960f385",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Chapter B (Divisibility), printed p. 154, B46 “The largest prime factor of n”, opening paragraph, second infinitude question.",
+        "prior_credit": "Paul Erdős posed the question as reported by Richard K. Guy. Erdős Problems gives the formulation with a prime cofactor.\nRichard K. Guy 记载此问由 Paul Erdős 提出。《Erdős 问题》给出了含素因子的等价表述。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many primes $p$ for which some prime $q$ and some nonnegative integers $k$ and $\\ell$ satisfy $p = 2^k 3^\\ell q + 1$?",
+          "title": "Infinitely many primes one more than a prime times powers of two and three?",
+          "value": "This version asks whether infinitely many primes have a predecessor that, after division by a prime factor, has only two and three as permitted prime factors. Either exponent may vanish."
+        },
+        "zh": {
+          "statement": "是否有无穷多个素数 $p$，使得存在素数 $q$ 和非负整数 $k$、$\\ell$，满足 $p = 2^k 3^\\ell q + 1$？",
+          "title": "二的幂、三的幂和一个素数相乘再加一，能得到无穷多个素数吗？",
+          "value": "这一问允许素数减一后除以某个素因子所余的整数以二或三为素因子，并询问满足条件的素数是否有无穷多个。两个指数都可以取零。"
+        }
+      }
+    }
+  }
 }
